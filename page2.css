@@ -1,0 +1,172 @@
+body {
+
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(#41e5d9, #4d8fe2);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+html {
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    font-size: 10px;
+    font-family: sans-serif;
+}
+
+h1 {
+    font-size: 3.2rem;
+    margin: 0 0 1.6rem;
+}
+
+main {
+    width: 100%;
+    max-width: 40rem;
+    background-color: #fff;
+    border-radius: 0.8rem;
+    padding: 3.2rem 2.4rem;
+}
+
+.todo-list-section {
+    margin: 1rem 0 1.6rem;
+    min-height: 30rem;
+}
+
+.todo-list-section > ul {
+    padding-inline-start: 0;
+    height: 28rem;
+    margin-top: 10rem;
+    display: flex;
+    flex-direction: column;
+    overflow: auto;
+    margin-top: 5rem;
+    gap:.8rem
+}
+
+.todo-list-section > ul > li {
+    list-style-type: none;
+    padding: .8rem 1.6rem;
+    margin-top: 7px;
+    
+    font-size: 1.6rem;
+    background-color: #eeeaea;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: .8rem;
+    border-radius: .4rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative; 
+    z-index: 1;
+}
+
+.todo-list-section > ul > li:hover {
+    transform: translateY(-5px) ;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.todo-list-section > ul > li:last-child {
+    margin-bottom: 0;
+}
+
+.todo-list-section > ul > li > button {
+    width: 2.4rem;
+    height: 2.4rem;
+    background-color: red;
+    color: #fff;
+    border: none;
+    border-radius: .4rem;
+    cursor: pointer;
+    transition:  0.3s ease;
+}
+
+.todo-list-section > ul > li > button:hover {
+    background-color: #da5c3e;
+}
+
+.checkbox-label-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.checkbox-label-container > label {
+    cursor: pointer;
+}
+
+.checkbox-label-container > input {
+    margin-right: .8rem;
+    cursor: pointer;
+}
+
+#create-tod-section{
+    width: 100%;
+}
+
+
+#create-todo-form{
+    font-size: 1.6rem;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+.input-description{
+    height: 3.2rem;
+    width: 100%;
+    font-size: 1.6rem;
+    border-radius:.4rem;
+    margin-right: .4rem;
+    outline: 0;
+    border: 1px solid #646464;
+    padding-left: .8rem;
+
+}
+.input-description:hover{
+    border: 1px solid #5eb7f6;
+    
+    
+}
+.input-description:focus {
+    border: 2px solid #5eb7f6; 
+    box-shadow: 0 0 5px rgba(94, 183, 246, 0.5); 
+}
+
+.add-task-btn {
+    box-sizing: border-box;
+    height: 3.6rem;
+    width: 3.6rem;
+    color: #fff;
+    background-color: #8f49e7;
+    border: none;
+    border-radius: 0.4rem;
+    font-size: 2.4rem;
+    cursor: pointer;
+    box-shadow: 0 4px 0 #6b32b3; 
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.add-task-btn:hover {
+    transform: translateY(2px); 
+    box-shadow: 0 2px 0 #6b32b3; 
+    opacity: 0.95;
+}
+input[type="checkbox"] {
+    width: 2.3rem;
+    height: 2.3rem;
+    accent-color: #5eb7f6; 
+    border-radius: 6px;
+    cursor: pointer;
+    
+}
+.delete-btn{
+    cursor: pointer;
+    transition: color 0.2s ease;
+    z-index: 10;
+    user-select: none;
+}
+
+.delete-btn:hover {
+    color: red;
+}
